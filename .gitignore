@@ -1,1 +1,12 @@
-node_modules/
+node_modules
+.expo
+.expo-shared
+android/
+ios/
+.env
+.env.local
+.DS_Store
+npm-debug.log
+yarn-error.log
+dist
+build
