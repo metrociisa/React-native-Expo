@@ -48,3 +48,18 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+## Evaluación 1 — Demo
+
+Se graba un video corto mostrando la funcionalidad requerida (login y tabs)
+
+- Video de demostración: https://youtube.com/shorts/jXXK4dEJcdY?si=WBcbdn0c_WZdU4vO 
+
+La app contiene una pantalla de Login. Usa cualquier email y la contraseña `1234` para iniciar sesión. Tras iniciar sesión verás dos pestañas: Home y Perfil — en Perfil se muestra el email ingresado.
+
+## **Recomendaciones del docente**
+
+- Verifica que tu proyecto compile sin errores antes de entregar.
+- Asegúrate de incluir los archivos `app.json` y `tsconfig.json`.
+- No incluyas la carpeta `node_modules` en tu repositorio.
+- Mantén tu código comentado, limpio y organizado.
